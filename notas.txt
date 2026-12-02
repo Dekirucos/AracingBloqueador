@@ -1,0 +1,18 @@
+# Notas de versión - Aracing Simuladores (servidor del mostrador)
+#
+# Este archivo va en GitHub, al lado de version.json.
+# Cada versión empieza con "## " y el número. Cada punto, con "- ".
+# Las líneas que empiezan con # (un solo numeral) no se muestran.
+# Editalo ANTES de cambiar el número en version.json.
+
+## 3.0
+- Pantalla nueva, más rápida y con animaciones suaves.
+- Al pasar el mouse por un simulador, la tarjeta se destaca.
+- Cada tarjeta muestra el nombre del cliente. Durante el minuto para acomodarse dice "ACOMODANDO".
+- En los últimos 5 minutos el reloj se pone rojo; en pausa, amarillo.
+- Desbloquear es más rápido: el tipo y el tiempo se eligen con botones. Se agregó la opción de 30 minutos.
+- Nuevo botón "Prender todos" en Encender PCs: prende todos los simuladores apagados de una vez.
+- Abajo se ve el resumen: cuántos están en uso, bloqueados, en pausa y desconectados.
+- Al abrir el programa, cada simulador aparece como realmente está (antes se veían todos desbloqueados).
+- Reportes, Configuración, Usuarios y Comandos abren al instante.
+- Se pueden seleccionar varios simuladores arrastrando el mouse en un espacio vacío, o con Ctrl+A.
